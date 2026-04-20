@@ -1,0 +1,19 @@
+{
+  "name": "gorev-04-csrf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "overrides": {
+    "csurf": {
+      "cookie": "0.7.0"
+    }
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "csurf": "^1.11.0",
+    "express": "^4.21.2"
+  }
+}

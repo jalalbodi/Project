@@ -1,0 +1,15 @@
+{
+  "name": "gorev-02-sqli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node seed.js",
+    "vuln": "node vuln-login.js",
+    "secure": "node secure-login.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2"
+  }
+}

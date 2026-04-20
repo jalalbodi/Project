@@ -1,0 +1,57 @@
+{
+  "id": "34a6f6fa-33b9-4ff6-84f4-f4e746c96fdd",
+  "target": "https://example.com",
+  "normalized_target": "https://example.com",
+  "status": "completed",
+  "score": 78,
+  "grade": "C",
+  "progress": 100,
+  "created_at": "2026-04-20T10:00:00Z",
+  "updated_at": "2026-04-20T10:00:12Z",
+  "summary": {
+    "modules_total": 7,
+    "modules_completed": 7,
+    "passed_checks": 3,
+    "warning_count": 2,
+    "fail_count": 3
+  },
+  "modules": {
+    "headers": {
+      "name": "headers",
+      "status": "completed",
+      "score": 64,
+      "duration_ms": 182,
+      "findings": [
+        {
+          "id": "HDR-X-Frame-Options",
+          "module": "headers",
+          "title": "Missing X-Frame-Options header",
+          "severity": "medium",
+          "owasp": "A05:2021 Security Misconfiguration",
+          "description": "A recommended defensive response header is missing.",
+          "evidence": "Header X-Frame-Options was absent from the response.",
+          "recommendation": "Set DENY or SAMEORIGIN to prevent clickjacking."
+        }
+      ]
+    },
+    "tls": {
+      "name": "tls",
+      "status": "completed",
+      "score": 92,
+      "duration_ms": 380,
+      "findings": []
+    }
+  },
+  "vulnerabilities": [
+    {
+      "id": "HDR-X-Frame-Options",
+      "module": "headers",
+      "title": "Missing X-Frame-Options header",
+      "severity": "medium",
+      "owasp": "A05:2021 Security Misconfiguration",
+      "description": "A recommended defensive response header is missing.",
+      "evidence": "Header X-Frame-Options was absent from the response.",
+      "recommendation": "Set DENY or SAMEORIGIN to prevent clickjacking."
+    }
+  ]
+}

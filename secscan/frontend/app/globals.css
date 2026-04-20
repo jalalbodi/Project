@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  min-height: 100%;
+  background: #f6f0e7;
+}
+
+body {
+  min-height: 100vh;
+  color: #0a1722;
+  background-image: radial-gradient(circle at top, rgba(215, 166, 60, 0.16), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(27, 93, 84, 0.12), transparent 26%),
+    linear-gradient(135deg, #faf5ed 0%, #eef5fa 55%, #f8efe2 100%);
+}
+
+::selection {
+  background: rgba(200, 91, 54, 0.18);
+}
+
+.panel {
+  @apply rounded-[28px] border border-white/70 bg-white/75 shadow-panel backdrop-blur;
+}
+
+.panel-dark {
+  @apply rounded-[28px] border border-ink/10 bg-ink text-white shadow-panel;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em];
+}

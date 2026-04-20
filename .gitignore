@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+coverage/
+tmp/
+*.log
+*.out
+*.exe
+*.pdf
+*.pyc
+*.pid
+*.tar
+__pycache__/
+.env
+.env.local
+bin/

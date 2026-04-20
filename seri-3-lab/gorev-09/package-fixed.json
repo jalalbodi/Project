@@ -1,0 +1,10 @@
+{
+  "name": "gorev-09-sbom-cve-fixed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Patched dependency set",
+  "dependencies": {
+    "express": "4.21.2",
+    "lodash": "4.17.21"
+  }
+}

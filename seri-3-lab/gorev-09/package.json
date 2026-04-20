@@ -1,0 +1,10 @@
+{
+  "name": "gorev-09-sbom-cve",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intentionally outdated dependencies for SBOM and CVE demonstration",
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.19"
+  }
+}
