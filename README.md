@@ -1,5 +1,10 @@
 # Web Security Lab + SecScan
 
+## Student Information
+
+- Name: Abdulrahman Ali
+- Student Number: 23080410313
+
 This workspace contains two deliverables:
 
 1. `seri-3-lab/`: G1-G10 web security lab tasks
